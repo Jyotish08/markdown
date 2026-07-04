@@ -113,7 +113,7 @@ export default function SettingsPage() {
               <div className="flex items-center justify-between">
                 <div>
                   <p className="text-body-sm font-medium text-text-high">Strip HTML comments</p>
-                  <p className="text-caption text-text-low">Remove <!-- comments --> from output.</p>
+                  <p className="text-caption text-text-low">Remove {"<!-- comments -->"} from output.</p>
                 </div>
                 <input
                   type="checkbox"
